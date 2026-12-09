@@ -1,20 +1,20 @@
 {
-  "name": "django_cursor_pagination",
-  "package": "django-cursor-pagination",
-  "version": "1.0.0",
-  "title": "مكتبة django_cursor_pagination — مكتبة cursor_pagination للغة APL للغة APL",
-  "description": "مكتبة cursor_pagination للغة APL. كلمات عربية للغة APL تلف حزمة cursor_pagination.",
-  "entry": "django_cursor_pagination_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-cursor-pagination"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_cursor_pagination"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_cursor_pagination"
+ "name": "django_cursor_pagination",
+ "package": "django-cursor-pagination",
+ "version": "1.0.0",
+ "title": "مكتبة django_cursor_pagination للغة APL",
+ "description": "مكتبة cursor_pagination للغة APL. كلمات عربية للغة APL تلف حزمة cursor_pagination.",
+ "entry": "django_cursor_pagination_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-cursor-pagination"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_cursor_pagination"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_cursor_pagination"
 }
